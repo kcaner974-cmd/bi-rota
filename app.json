@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Bi’ Rota",
+    "slug": "bi-rota",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.birota.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#061726"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.birota.app",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#061726",
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-image",
+      "expo-status-bar"
+    ]
+  }
+}

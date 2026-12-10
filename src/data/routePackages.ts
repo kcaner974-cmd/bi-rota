@@ -1,0 +1,43 @@
+import type { RoutePackage } from '../types';
+
+export const ROUTE_PACKAGES = [
+  {
+    id: 'tarihi-yarimada',
+    title: 'Tarihî Yarımada',
+    shortDescription: 'İstanbul’un simge yapılarını tek günde keşfet.',
+    description: 'İstanbul’un temel tarihî yapılarını kapsayan yoğun kültür rotası.',
+    placeIds: ['topkapi', 'ayasofya', 'sultanahmet', 'yerebatan'],
+    coverPlaceId: 'ayasofya',
+    recommendedStartTime: '09:00',
+    difficulty: 'Yoğun',
+    regionLabel: 'Fatih · Tarihî Yarımada',
+    tags: ['Tarih', 'Kültür', 'Mimari'],
+    transportNote: 'Duraklar birbirine yakın. Rotanın büyük bölümü yürüyerek tamamlanabilir.',
+  },
+  {
+    id: 'beyoglu-bogaz',
+    title: 'Beyoğlu’ndan Boğaz’a',
+    shortDescription: 'Sanattan şehir yürüyüşüne, oradan Boğaz kıyısına.',
+    description: 'Sanat, şehir yürüyüşü, manzara ve Boğaz sahilini birleştiren rota.',
+    placeIds: ['pera-muzesi', 'istiklal', 'galata', 'ortakoy'],
+    coverPlaceId: 'galata',
+    recommendedStartTime: '09:30',
+    difficulty: 'Orta',
+    regionLabel: 'Beyoğlu · Beşiktaş',
+    tags: ['Sanat', 'Yürüyüş', 'Boğaz'],
+    transportNote: 'Galata’dan Ortaköy’e geçiş için tramvay ve otobüs birlikte kullanılabilir.',
+  },
+  {
+    id: 'halic-balat',
+    title: 'Haliç ve Balat',
+    shortDescription: 'Tarih, renkli sokaklar ve sakin Haliç manzarası.',
+    description: 'Tarih, renkli sokaklar ve Haliç manzarasını birleştiren daha rahat rota.',
+    placeIds: ['panorama-1453', 'balat', 'pierre-loti'],
+    coverPlaceId: 'balat',
+    recommendedStartTime: '10:00',
+    difficulty: 'Rahat',
+    regionLabel: 'Zeytinburnu · Balat · Eyüpsultan',
+    tags: ['Tarih', 'Sokak', 'Manzara'],
+    transportNote: 'Duraklar arasında otobüs veya tramvay kullanmak yürüyüş süresini azaltır.',
+  },
+] as const satisfies readonly RoutePackage[];
